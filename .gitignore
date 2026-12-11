@@ -1,0 +1,4 @@
+.env
+bcd_diag.txt
+__pycache__/
+*.py[cod]
